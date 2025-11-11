@@ -20,7 +20,7 @@ export class UserManager {
     });
     user.validate();
     this.#users.push(user);
-    await this.#save(); // ✅ sauvegarde correcte
+    await this.#save(); //  sauvegarde correcte
     return user;
   }
 
@@ -29,7 +29,7 @@ export class UserManager {
     if (!userfind) {
       throw new NotFoundError('Utilisateur introuvable.');
     }
-    return userfind; // ✅ correction du nom de variable
+    return userfind; //  correction du nom de variable
   }
 
   async updateUser(id, data) {
@@ -60,7 +60,7 @@ export class UserManager {
   }
 
   /*#loadFromStorage() {
-    const raw = storage.get('users-v1'); // ✅ clé correcte
+    const raw = storage.get('users-v1');
     if (raw && Array.isArray(raw)) {
       this.#users = raw.map(item => new User(item));
       this.#nextId = this.#users.reduce((max, u) => Math.max(max, u.id), 0) + 1;
